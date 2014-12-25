@@ -1,9 +1,9 @@
 *Short description*
 
-In English:
+*In English:*
 Multiple Text Editor the application for automation of routine work on editing a set of files with text information. But instead of work with regular expressions, special characters and any another complex things you can select any options via UI elements. My main concern on creating this app was learning of WPF design in that time, so don't get it really strong. And feel free to use it for your own.
 
-In Russian:
+*In Russian:*
 Multiple Text Editor приложение для автоматизации рутинной работы по редактированию множества файлов с текстовой информацией. Программа позволяет выполнять поиск текстовых файлов в дереве каталогов по указанной маске. Также поддерживается работа с одним указанным файлом, либо текстом, взятым из текстового поля. В найденном тексте приложение позволяет выполнять замену, вставку или удаление данных. Все названные операции детализированы, что означает возможность их гибкой настройки. Например, операция удаления текста представлена сразу 6 различными условиями: удаление перед заданной строкой, после заданной строки, между двумя строчками, в конце файла, в начале файла, удаление конкретной строчки. То же самое касается операций Вставки и Замены текста.
 
 *Поиск файлов*
